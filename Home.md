@@ -6,8 +6,8 @@
 ## Upcoming work:
 **till 2015-09-05** - RM - computing ExF for given network snapshots provided by Marcin
 
-**till 2015-09-05** - MK - choosing the best parameters for the dataset suggested by GL
+**till 2015-09-09** - MK - choosing the best parameters for the dataset suggested by GL
 
-**till 2015-09-05** - MK - computing network measures for each event for the manufacturing dataset
+**till 2015-09-11** - MK - computing network measures for each event for the manufacturing dataset
 
 ## Comments:
